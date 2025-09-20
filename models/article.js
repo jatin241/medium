@@ -18,6 +18,13 @@ function createArticle(sequelize,DataTypes){
         unique:true
       }
   });
+  sequelize.sync()  
+  .then(() => {
+    console.log("All models were synchronized successfully.");
+  })
+  .catch(err => console.error("Error syncing DB:", err));
   return Article;
 }
+
 module .exports= createArticle
+

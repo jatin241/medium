@@ -9,3 +9,4 @@ async function down(queryInterface,Sequelize){
     await queryInterface.removeColumn(Articles,'viewCount');
 }
 module.exports={up,down}
+

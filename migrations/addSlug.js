@@ -1,5 +1,7 @@
 'use strict';
 
+const { Sequelize } = require("../models");
+
 async function up(queryInterface, Sequelize) {
   await queryInterface.addColumn('Articles', 'slug', {
     type: Sequelize.STRING,
@@ -13,3 +15,6 @@ async function down(queryInterface, Sequelize) {
 }
 
 module.exports = { up, down };
+
+
+
